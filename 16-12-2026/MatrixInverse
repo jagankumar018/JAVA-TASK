@@ -1,0 +1,48 @@
+import java.util.Scanner;
+import java.util.Arrays;
+
+public class MatrixInverse{
+    public static void main(String[] args)
+    {
+        int[][] A=new int[2][2];
+        double[][] Ainverse=new double[2][2];
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter elements for matrix");
+        for(int i=0;i<2;i++)
+        {
+            for(int j=0;j<2;j++)
+            {
+                System.out.println("enter the "+(i+j+1)+" element");
+                A[i][j]=sc.nextInt();
+
+            }
+           
+            
+
+        }
+        int det=((A[0][0]*A[1][1])-(A[1][0]*A[0][1]));
+        for(int i=0;i<2;i++)
+        {
+            for(int j=0;j<2;j++)
+            {
+                Ainverse[i][j]=A[i][j]/det;
+            }
+
+        }
+         for(int i=0;i<2;i++)
+        {
+            for(int j=0;j<2;j++)
+            {
+                System.out.println(Ainverse[i][j]+" ");
+            }
+            System.out.println();
+
+        }
+        
+
+
+
+
+
+    }
+}

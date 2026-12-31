@@ -101,7 +101,7 @@ class queue{
         Node temp=head;
 
         while(temp!=null){
-            System.out.println(temp.PatientId+"--->");
+            System.out.print(temp.PatientId+"--->");
             temp=temp.next;
 
 
